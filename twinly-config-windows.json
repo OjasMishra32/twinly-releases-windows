@@ -1,0 +1,7 @@
+{
+  "minSupportedVersion": "1.0.3",
+  "killSwitch": false,
+  "mode": "byok",
+  "message": "",
+  "updateURL": "https://github.com/OjasMishra32/twinly-releases-windows/releases/latest"
+}
