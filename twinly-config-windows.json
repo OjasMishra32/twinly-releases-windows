@@ -1,8 +1,8 @@
 {
   "killSwitch" : false,
   "message" : "",
-  "minSupportedVersion" : "1.0.3",
+  "minSupportedVersion" : "1.1.0",
   "mode" : "byok",
-  "sig" : "y6vukgcuD4RqvWwuTwyjIiNlju4fvKqZwfgeejxBNiKrBP\/0sSABTahX4Xb\/IJnSfW+iB9sdy6LFdZVUf7ybDw==",
+  "sig" : "bpPU3x8bZejjGJqLkXj3r6N07gD9Kz2eVyvEUhraOZ6bBXMnaUxAgDoxkhcREsJBkEClVzoDQUGo6vuNovBtAg==",
   "updateURL" : "https:\/\/github.com\/OjasMishra32\/twinly-releases-windows\/releases\/latest"
 }
